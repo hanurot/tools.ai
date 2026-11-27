@@ -41,7 +41,7 @@ We ran a full hands-on Frase trial on November 15, 2026 and documented every scr
 | Publishing | WordPress, Webflow, Sanity, Wix, FraseCMS | WordPress, Google Docs, Contentful, Zapier |
 | G2 rating | 4.8/5 (~300 reviews) | 4.8/5 (~550 reviews) |
 
-*Surfer prices are the yearly-billed rates on its pricing page; trackers in November 2026 report no published month-to-month price. Pricing trackers also disagree on whether Surfer's document quotas are monthly or yearly, so confirm on [Surfer's site](https://surferseo.com/){: rel="nofollow" } before you buy.*
+*Surfer prices are the yearly-billed rates on its pricing page (monthly billing runs about 20% higher; see our [Surfer SEO pricing breakdown](/surfer-seo-pricing/)). Surfer lists its documents as a yearly pool: 120 on Discovery, 360 on Standard and Pro.*
 
 ## The core difference: drafting engine vs optimization editor
 

@@ -32,6 +32,8 @@ Surfer is a strong product: about 4.8/5 on G2 from roughly 550 reviews. But publ
 - **It's an optimizer first.** If you want the tool to research and draft, not just score, other tools do more per dollar.
 - **Score-chasing.** Some reviewers report ranking drops after following suggestions too literally.
 
+For what each Surfer plan costs and includes, see our [Surfer SEO pricing breakdown](/surfer-seo-pricing/).
+
 ## Surfer alternatives compared
 
 | Tool | Entry price | AI drafts | Content score | AI-search tracking | Trial / refund |
