@@ -104,7 +104,7 @@ Billed yearly, that works out to roughly **$3.90 per article on Starter, $2.58 o
 **Not a good fit:**
 
 - Hobby bloggers writing once or twice a month. A cheaper optimizer will do.
-- Teams that need rank tracking, backlink data and keyword databases in one suite. That's Semrush or Ahrefs territory.
+- Teams that need rank tracking, backlink data and keyword databases in one suite. That's Semrush or Ahrefs territory (see [Frase vs Semrush](/frase-vs-semrush/)).
 
 ## Frase alternatives
 

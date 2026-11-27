@@ -76,7 +76,7 @@ Clearscope grades drafts from F to A++ against ranking pages and is loved for it
 
 ## 5. Semrush Content Toolkit — best if you already live in Semrush
 
-Semrush's Content Toolkit costs $60/month (billed annually per its pricing page) and bundles Topic Finder, an SEO brief generator, a content optimizer, AI rewriting and one-click WordPress publishing. It has a 7-day trial. AI-search visibility is a separate Semrush product, not part of this toolkit.
+Semrush's Content Toolkit costs $60/month (billed annually per its pricing page) and bundles Topic Finder, an SEO brief generator, a content optimizer, AI rewriting and one-click WordPress publishing. It has a 7-day trial. AI-search visibility is a separate Semrush product, not part of this toolkit. Head-to-head: [Frase vs Semrush](/frase-vs-semrush/).
 
 ## 6. Jasper — best for brand marketing copy
 
