@@ -56,7 +56,7 @@ The catch: **credits don't roll over.** If you buy Starter and write four articl
 
 ## What the free trial includes
 
-Frase's 7-day trial needs no credit card. In our trial (November 15, 2026), the Billing page showed these limits: 5 articles, 5 hero images, 25 AI images, 5 AI Visibility prompts, 15 research runs, 50 audit pages, 5,000 API requests, 1 domain and 3 seats.
+Frase's 7-day trial needs no credit card. In our trial (November 15, 2026), the Billing page showed these limits: 5 articles, 5 hero images, 25 AI images, 5 AI Visibility prompts, 15 research runs, 50 audit pages, 5,000 API requests, 1 domain and 3 seats. Day-by-day plan: [Frase free trial guide](/frase-free-trial/).
 
 ![Frase trial usage limits in Billing & Usage](/img/frase/27_trial_usage.jpg)
 

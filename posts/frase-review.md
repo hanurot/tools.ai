@@ -82,7 +82,7 @@ Billed yearly, that works out to roughly **$3.90 per article on Starter, $2.58 o
 - **Research to publish in one place.** You don't need a separate writer, optimizer and AI-visibility tracker.
 - **AI search tracking** is built in, which most competitors don't offer.
 - **Safe defaults:** the agent never publishes without approval unless you allow it.
-- **Free trial with no credit card.**
+- **Free trial with no credit card** ([what the trial includes](/frase-free-trial/)).
 
 ## Cons
 
