@@ -186,4 +186,4 @@ Both. Frase includes it on every plan; Surfer includes it from Standard upward a
 Neither has a permanent free plan. Frase has a 7-day free trial without a credit card. Surfer has no free plan; third-party trackers report a 7-day money-back guarantee on new subscriptions.
 
 **Can I use both?**
-Some writers do: Frase for research and briefs, Surfer for final optimization. For most solo users, paying for both is hard to justify. Pick the one that matches where you spend most of your time.
+Some writers do: Frase for research and briefs, Surfer for final optimization. For most solo users, paying for both is hard to justify. Pick the one that matches where you spend most of your time. Still undecided? Compare nine more [Surfer SEO alternatives](/surfer-seo-alternatives/).

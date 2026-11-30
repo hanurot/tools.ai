@@ -112,7 +112,7 @@ Billed yearly, that works out to roughly **$3.90 per article on Starter, $2.58 o
 - **Clearscope.** Premium content grading that enterprise teams like. It costs more and has fewer AI-writing features.
 - **NeuronWriter.** The budget pick, if you mainly want content scoring and NLP terms.
 
-We'll publish a head-to-head **Frase vs Surfer SEO** comparison next.
+Head-to-head: [Frase vs Surfer SEO](/frase-vs-surfer-seo/). Leaving Surfer? See our [Surfer SEO alternatives](/surfer-seo-alternatives/) list.
 
 ## How to test Frase in 7 days
 

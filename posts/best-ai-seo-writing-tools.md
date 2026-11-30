@@ -17,7 +17,7 @@ seo_description: The 8 best AI SEO writing tools in 2026 compared by price, AI d
 
 - **Best overall:** Frase (from $39/mo yearly, $49 monthly)
 - **Best budget:** [NeuronWriter](https://neuronwriter.com/){: rel="nofollow" } (from $23/mo)
-- **Best on-page editor:** [Surfer SEO](https://surferseo.com/){: rel="nofollow" } (from $49/mo yearly)
+- **Best on-page editor:** [Surfer SEO](https://surfer.ai/){: rel="nofollow" } (from $49/mo yearly; or see [Surfer SEO alternatives](/surfer-seo-alternatives/))
 - **Best premium content grade:** [Clearscope](https://www.clearscope.io/){: rel="nofollow" } (from $129/mo)
 - **Best inside an SEO suite:** [Semrush](https://www.semrush.com/){: rel="nofollow" } Content Toolkit ($60/mo)
 - **Best for brand marketing copy:** [Jasper](https://www.jasper.ai/){: rel="nofollow" } (from $59/seat/mo yearly)

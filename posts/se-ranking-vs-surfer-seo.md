@@ -107,6 +107,8 @@ A common, affordable stack for bloggers and small agencies: **SE Ranking for SEO
 
 [Try Frase free for 7 days]({{aff:frase}}){: .cta rel="sponsored nofollow" }
 
+More options beyond these two: [9 best Surfer SEO alternatives](/surfer-seo-alternatives/).
+
 ## Who should choose which
 
 | You are… | Best pick |
