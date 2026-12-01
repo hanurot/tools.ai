@@ -117,6 +117,9 @@ Grab our 7-day testing checklist: [The Frase Playbook (free PDF)](/free-frase-pl
 
 Frase and Clearscope solve different problems. Frase is a drafting and research engine with optimization and AI-search tracking built in, priced for individuals and small agencies. Clearscope is a premium grading tool priced for content teams, with unlimited users as its standout perk. If you're a one- to three-person operation that needs articles written, start with Frase's free trial. If you manage a larger team of writers who already produce drafts, Clearscope's 14-day trial is worth running alongside it.
 
+
+Comparing the two market leaders directly? See [Surfer SEO vs Clearscope](/surfer-seo-vs-clearscope/).
+
 ## FAQ
 
 **Is Frase cheaper than Clearscope?**
