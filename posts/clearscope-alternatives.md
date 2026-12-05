@@ -117,7 +117,7 @@ Plan your evaluation with [The Frase Playbook (free PDF)](/free-frase-playbook/)
 For most readers of this site, the best move away from Clearscope is Frase: it costs far less for one to three people, writes full drafts, and includes AI-search tracking. Teams that love Clearscope's editor but want a lower bill should look at Surfer, and budget teams with many users should look at NeuronWriter's Gold plan. Whatever you choose, run the new tool side by side on your top pages for a few weeks before cancelling Clearscope, so you can compare real results rather than scores.
 
 
-Comparing the two market leaders directly? See [Surfer SEO vs Clearscope](/surfer-seo-vs-clearscope/).
+Comparing the two market leaders directly? See [Surfer SEO vs Clearscope](/surfer-seo-vs-clearscope/). Every Clearscope limit and add-on: [Clearscope pricing](/clearscope-pricing/).
 
 ## FAQ
 

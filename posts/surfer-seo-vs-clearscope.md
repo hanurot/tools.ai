@@ -60,7 +60,7 @@ Full breakdown: [Surfer SEO pricing explained](/surfer-seo-pricing/).
 | Business | $399/mo | 300 | 300 | 50 | 20 | Unlimited |
 | Enterprise | Custom | Custom | Custom | Custom | Custom | Unlimited |
 
-Clearscope sells add-ons when you hit limits: extra drafts cost $50 each on Essentials ($20 on Business), extra pages $25 per block on Essentials ($15 on Business) and extra tracked queries a few dollars each. There's a 14-day free trial and no contract.
+Clearscope sells add-ons when you hit limits: extra drafts cost $50 each on Essentials ($20 on Business), extra pages $25 per block on Essentials ($15 on Business) and extra tracked queries a few dollars each. There's a 14-day free trial and no contract. Full breakdown: [Clearscope pricing explained](/clearscope-pricing/).
 
 **Who's cheaper?** For one writer, Surfer by a wide margin ($49 vs $129). For a team of six or more, Clearscope Essentials can be cheaper, because Surfer caps seats (3 on Standard, 5 on Pro) while Clearscope includes unlimited users from the first plan.
 
