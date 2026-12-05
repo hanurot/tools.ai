@@ -108,6 +108,9 @@ Every tool here produces drafts that need human editing. AI can't add your first
 
 Want our 7-day testing plan? Get [The Frase Playbook (free PDF)](/free-frase-playbook/).
 
+
+Compare every tool's current price in one table: [AI SEO tool pricing 2026](/ai-seo-tool-pricing/).
+
 ## FAQ
 
 **What is the best AI tool for SEO writing in 2026?**

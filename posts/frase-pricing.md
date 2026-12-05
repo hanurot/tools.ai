@@ -123,6 +123,9 @@ If Frase saves you at least an hour per article, Starter pays for itself after o
 
 Want a plan-picker worksheet? It's inside [The Frase Playbook (free PDF)](/free-frase-playbook/).
 
+
+Compare every tool's current price in one table: [AI SEO tool pricing 2026](/ai-seo-tool-pricing/).
+
 ## FAQ
 
 **Does Frase have a free plan?**

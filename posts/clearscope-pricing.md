@@ -106,6 +106,9 @@ In our hands-on Frase test, the AI draft scored 94% GEO and 78% SEO but only 33%
 
 **No, for:** solo bloggers, affiliate site owners and freelancers publishing a handful of articles a month. At $129 a month with one user, you're paying for seats you won't use. Start with Frase or Surfer, and look at our list of [Clearscope alternatives](/clearscope-alternatives/) for more options.
 
+
+Compare every tool's current price in one table: [AI SEO tool pricing 2026](/ai-seo-tool-pricing/).
+
 ## FAQ
 
 **How much does Clearscope cost per month?**
