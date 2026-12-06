@@ -88,7 +88,7 @@ The crossover point is around **five or more people**. Below that, Clearscope is
 | **Research → brief → draft** | Partly | Partly | Yes |
 | **AI-search tracking** | 50 queries (ChatGPT, Gemini) | None on Discovery | ChatGPT + Google AI |
 | **Users** | Unlimited | 1 | 1 |
-| **Free trial** | 14 days | Money-back window | 7 days, no card |
+| **Free trial** | 14 days | 7 days of Pro, card required | 7 days, no card |
 
 **Pick Clearscope if** you run a content team, want the simplest grading for many writers, and value unlimited seats.
 **Pick Surfer if** you're one SEO-minded writer who wants detailed on-page guidance ([Surfer SEO vs Clearscope](/surfer-seo-vs-clearscope/)).

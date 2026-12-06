@@ -53,7 +53,7 @@ For what each Surfer plan costs and includes, see our [Surfer SEO pricing breakd
 
 | Tool | Entry price | AI drafts | Content score | AI-search tracking | Trial / refund |
 |---|---|---|---|---|---|
-| **Surfer (baseline)** | $49/mo yearly (~$59 monthly) | Surfy AI | Content Score | 0 on Discovery; ChatGPT weekly on Standard | Money-back window |
+| **Surfer (baseline)** | $49/mo yearly (~$59 monthly) | Surfy AI | Content Score | 0 on Discovery; ChatGPT weekly on Standard | 7-day trial of Pro, card required |
 | **Frase** | $39/mo yearly, $49 monthly | 10/mo on Starter | SEO + GEO + EEAT | Every plan | 7-day trial, no card |
 | **NeuronWriter** | $23/mo ($19 yearly) | AI credits | NLP content score | Add-on | 7-day trial, 30-day refund |
 | **Clearscope** | $129/mo | 20 Drafts/mo | A++ grade | ChatGPT & Gemini | 14-day trial |

@@ -34,7 +34,7 @@ seo_description: "SE Ranking is an SEO suite, Surfer is a content optimizer. Pri
 | **Site audit** | 250k pages/month on Core | Content audit of tracked pages |
 | **Content editor / AI writing** | Content marketing tools included | Core product: Content Editor, Surfy AI, content score |
 | **AI search visibility** | 25 prompts daily, 5 AI engines (included) | 0–100 prompts depending on plan |
-| **Free trial** | 14 days, no credit card | No classic trial; short money-back window |
+| **Free trial** | 14 days, no credit card | 7 days of Pro, card required |
 
 ## Pricing compared
 
@@ -99,7 +99,7 @@ Both tools assume you (or your writers) produce the article. If what slows you d
 | **Content score** | SEO + GEO + EEAT | Content Score | Content tools |
 | **Rank tracking & backlinks** | No | No | Yes |
 | **AI visibility** | ChatGPT + Google AI | None | 25 prompts, 5 engines |
-| **Free trial** | 7 days, no card | Money-back window | 14 days, no card |
+| **Free trial** | 7 days, no card | 7 days, card required | 14 days, no card |
 
 ![Frase content score panel comparing a draft with top-ranking pages](/img/frase/21_score_panel.jpg)
 
@@ -131,7 +131,7 @@ Surfer is cheaper to start: $49/month billed yearly vs $103.20 for SE Ranking Co
 Yes. Local and content marketing tools are included in SE Ranking's Core and Growth plans.
 
 **Do SE Ranking and Surfer have free trials?**
-SE Ranking offers a 14-day free trial with no credit card. Surfer doesn't offer a classic free trial; check its current money-back terms before buying. Frase offers a 7-day free trial with no credit card.
+SE Ranking offers a 14-day free trial with no credit card. Surfer offers a 7-day free trial of its Pro plan, but it needs a card and converts to paid unless you cancel. Frase offers a 7-day free trial with no credit card.
 
 **Can I use SE Ranking and Surfer together?**
 Yes, many teams pair an SEO suite with a content tool. If you're on a budget, SE Ranking plus Frase covers SEO data and article creation for less than Surfer Pro alone.

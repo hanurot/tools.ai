@@ -37,7 +37,7 @@ We ran a full hands-on Frase trial on November 15, 2026 and documented every scr
 | Quota unit | Researched & drafted **articles** (10 / 40 / 100 per month) | Content **documents** (120 / 360 / 360 / unlimited) |
 | Features gated by plan? | No, plans differ by volume only | Yes, AI tracking, templates and API depend on tier |
 | AI search tracking | Every plan: ChatGPT + Google AI on Starter, + Perplexity on Professional, + Claude & Gemini on Scale | Not on Discovery; Standard tracks ChatGPT weekly; Pro and above track ChatGPT, Gemini, Perplexity, Google AI Overviews and AI Mode daily |
-| Free trial | 7 days, no credit card | No free plan; money-back guarantee on new subscriptions reported |
+| Free trial | 7 days, no credit card | 7-day trial of Pro; card required, converts to paid unless cancelled |
 | Publishing | WordPress, Webflow, Sanity, Wix, FraseCMS | WordPress, Google Docs, Contentful, Zapier |
 | G2 rating | 4.8/5 (~300 reviews) | 4.8/5 (~550 reviews) |
 
@@ -183,7 +183,7 @@ Frase. Its whole workflow is built to research and draft complete articles from 
 Both. Frase includes it on every plan; Surfer includes it from Standard upward and offers a standalone AI Search Analytics plan.
 
 **Does either have a free plan?**
-Neither has a permanent free plan. Frase has a 7-day free trial without a credit card. Surfer has no free plan; third-party trackers report a 7-day money-back guarantee on new subscriptions.
+Neither has a permanent free plan. Frase has a 7-day free trial without a credit card. Surfer offers a 7-day free trial of its Pro plan for new accounts, but you enter a card and it converts to a paid plan unless you cancel. See [Surfer SEO free trial](/surfer-seo-free-trial/).
 
 **Can I use both?**
 Some writers do: Frase for research and briefs, Surfer for final optimization. For most solo users, paying for both is hard to justify. Pick the one that matches where you spend most of your time. Still undecided? Compare nine more [Surfer SEO alternatives](/surfer-seo-alternatives/).

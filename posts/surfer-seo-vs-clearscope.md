@@ -35,7 +35,7 @@ seo_description: "Surfer from $49/mo yearly vs Clearscope from $129/mo with unli
 | **AI-search tracking** | 0 / 25 / 50 / 100 prompts by plan | 50 or 300 tracked queries (ChatGPT, Gemini) |
 | **Pages monitored** | 10–500 | 50 or 300 |
 | **Contract** | Yearly prices advertised | No contracts |
-| **Free trial** | No classic trial; money-back window | 14-day free trial |
+| **Free trial** | 7 days of Pro, card required | 14-day free trial |
 
 *Fair use.
 
@@ -105,7 +105,7 @@ Surfer and Clearscope both assume you bring the draft. If the slow part is **res
 | **Content score** | SEO + GEO + EEAT | Content Score | Letter grade |
 | **AI-search tracking** | ChatGPT + Google AI | None | 50 queries |
 | **Users** | 1 | 1 | Unlimited |
-| **Free trial** | 7 days, no card | Money-back window | 14 days |
+| **Free trial** | 7 days, no card | 7 days, card required | 14 days |
 
 ![Frase research results showing keywords, top pages and content gaps](/img/frase/13_research_results.jpg)
 
@@ -134,7 +134,7 @@ For most solo writers and small SEO teams, yes: it costs less and includes more 
 For a team with several writers, often yes, because every user is included. For one person, Surfer or Frase gives more for the money.
 
 **Does Clearscope have a free trial?**
-Yes, Clearscope offers a 14-day free trial and no contracts. Surfer has no classic free trial; Frase offers 7 days with no credit card.
+Yes, Clearscope offers a 14-day free trial and no contracts. Surfer offers a 7-day trial of its Pro plan with a card required; Frase offers 7 days with no credit card.
 
 **Which tracks AI search better, Surfer or Clearscope?**
 Clearscope Essentials tracks 50 queries in ChatGPT and Gemini. Surfer Standard tracks 25 ChatGPT prompts weekly; Surfer Pro tracks 50 daily across five AI engines.

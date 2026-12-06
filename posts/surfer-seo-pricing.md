@@ -54,7 +54,7 @@ Surfer advertises yearly prices. Its pricing page lists the yearly saving for ea
 | Pro | $2,184/yr | ~$2,628/yr | $444 |
 | Peace of Mind | $3,588/yr | ~$4,308/yr | $720 |
 
-If you're not sure Surfer fits your workflow, pay monthly for the first month or two even though it costs more. Third-party pricing trackers report that annual plans can't be refunded once the short money-back window has passed. Check the current terms in Surfer's FAQ before you buy.
+If you're not sure Surfer fits your workflow, start with its 7-day free trial of Pro (card required; cancel before day 7 or it converts to the plan you chose), then pay monthly for a month or two before committing to a year. Surfer's help center says its 7-day money-back guarantee applies only to first-time subscribers who haven't had a trial, and annual-plan refunds depend on usage limits.
 
 ## Which Surfer plan should you choose?
 
@@ -87,7 +87,7 @@ The most common reason people search "Surfer SEO pricing" is to see whether some
 | **AI visibility** | None | ChatGPT + Google AI | ChatGPT (weekly) | + Perplexity |
 | **Seats** | 1 | 1 | 3 | 3 |
 | **Research → brief → draft** | Partly (Surfy) | Yes | Partly | Yes |
-| **Trial** | Money-back window | 7-day free trial, no card | Money-back window | 7-day free trial, no card |
+| **Trial** | 7 days of Pro, card required | 7-day free trial, no card | 7 days of Pro, card required | 7-day free trial, no card |
 
 ![Frase plans page showing Starter, Professional and Scale pricing](/img/frase/28_plans.jpg)
 
@@ -116,7 +116,7 @@ Compare every tool's current price in one table: [AI SEO tool pricing 2026](/ai-
 From $49/month on the Discovery plan billed yearly, or about $59 paid monthly. Standard is $99 ($119 monthly), Pro is $182 ($219) and Peace of Mind is $299 ($359). Enterprise is custom-priced.
 
 **Does Surfer SEO have a free plan?**
-No. Surfer has no permanent free plan. Its "Start for Free" buttons lead into paid plans, and Surfer has offered a short money-back window instead of a classic free trial. Check the current terms on Surfer's site before you sign up.
+Surfer has no permanent free plan, but new accounts get a 7-day free trial of the Pro plan. You enter a card at checkout and the trial converts to the plan you picked unless you cancel before day 7. Details: [Surfer SEO free trial](/surfer-seo-free-trial/).
 
 **Which Surfer plan includes AI visibility tracking?**
 Standard tracks 25 prompts in ChatGPT, refreshed weekly. Pro and Peace of Mind track 50 and 100 prompts daily across ChatGPT, Gemini, Perplexity, AI Overviews and AI Mode. Discovery has none. The standalone AI Search Analytics plan ($82/month yearly) tracks 50 prompts daily without the writing tools.

@@ -37,7 +37,7 @@ We ran a full Frase trial on November 15, 2026 (our draft scored 94% GEO, 78% SE
 |---|---|---|---|---|---|
 | Frase | $39/mo yearly ($49 monthly) | All-in-one research → draft → score | Yes, 10/mo on Starter | Yes, every plan | 7 days, no card |
 | NeuronWriter | $23/mo ($19 yearly) | Budget content scoring | Yes (AI credits) | Add-on | 7 days |
-| Surfer SEO | $49/mo yearly | Optimizing existing drafts | AI assistant | Standard plan and up | Money-back guarantee reported |
+| Surfer SEO | $49/mo yearly | Optimizing existing drafts | AI assistant | Standard plan and up | 7-day trial of Pro, card required |
 | Clearscope | $129/mo | Premium content grading | 20 Drafts/mo | ChatGPT & Gemini tracking | 14 days |
 | Semrush Content Toolkit | $60/mo | Semrush users | Yes | No (separate product) | 7 days |
 | Jasper | $59/seat/mo yearly | Brand marketing copy | Yes | GEO on Business plan | 7 days |
