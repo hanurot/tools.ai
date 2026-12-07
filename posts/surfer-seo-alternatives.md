@@ -60,7 +60,7 @@ For what each Surfer plan costs and includes, see our [Surfer SEO pricing breakd
 | **SE Ranking** | $103.20/mo yearly ($129 monthly) | Content tools | Content editor | 25 prompts daily, 5 engines | 14-day trial, no card |
 | **Semrush Content Toolkit** | $60/mo | Yes | Content Optimizer | Not included | 7-day trial |
 | **Writesonic** | $79/mo yearly ($99 monthly) | 15 articles/mo | Yes | 50 prompts | 7-day trial, no card |
-| **Scalenut** | $59/mo list (frequent promos) | GEO articles | Yes | ChatGPT & AI Overviews | 7-day trial, no refunds after |
+| **Scalenut** | $24/mo yearly promo ($59 monthly) | GEO articles | Yes | ChatGPT & AI Overviews | 7-day trial, no refunds after |
 | **MarketMuse** | Contact sales | Briefs to drafts | Topic authority | Citation tracking | Demo |
 | **Google Docs + free tools** | $0 | Any AI chatbot | Manual | Manual checks | — |
 
@@ -146,6 +146,9 @@ Stay if your team lives in Google Docs, already writes strong drafts and needs d
 [Test Frase as your Surfer replacement]({{aff:frase}}){: .cta rel="sponsored nofollow" }
 
 Want a 7-day evaluation plan? Download [The Frase Playbook (free PDF)](/free-frase-playbook/). For the full category, see [best AI SEO writing tools](/best-ai-seo-writing-tools/).
+
+
+Comparing Frase with Scalenut? See [Frase vs Scalenut](/frase-vs-scalenut/).
 
 ## FAQ
 

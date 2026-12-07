@@ -22,7 +22,7 @@ seo_description: "Current prices for Frase, Surfer, Clearscope, SE Ranking, Semr
 | **NeuronWriter** | Bronze | ~$19/mo | $23/mo | Content score, 25 documents | 7-day trial |
 | **Frase** | Starter | $39/mo | $49/mo | Research, briefs, AI drafts, SEO/GEO scores, AI tracking | 7-day trial, no card |
 | **Surfer SEO** | Discovery | $49/mo | ~$59/mo | Content editor, 120 documents/yr | 7-day trial of Pro, card required |
-| **Scalenut** | Entry plan | Frequent promos | From $59/mo list | GEO articles, AI tracking | 7-day trial |
+| **Scalenut** | Starter | $24/mo (annual promo) | $59/mo | GEO articles, 10 tracked prompts | 7-day trial |
 | **Semrush Content Toolkit** | Toolkit | — | $60/mo | Briefs, AI writing, optimization | 7-day trial |
 | **Writesonic** | Entry plan | ~$79/mo | ~$99/mo | AI-visibility prompts, AI articles | 7-day trial |
 | **SE Ranking** | Core | $103.20/mo | $129/mo | Full SEO suite + content tools + AI tracking | 14-day trial, no card |

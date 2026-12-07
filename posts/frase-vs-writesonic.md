@@ -127,6 +127,9 @@ Frase and Writesonic meet in the middle on "AI search", but they start from oppo
 
 [Try Frase free for 7 days]({{aff:frase}}){: .cta rel="sponsored nofollow" }
 
+
+Comparing Frase with Scalenut? See [Frase vs Scalenut](/frase-vs-scalenut/).
+
 ## FAQ
 
 **Is Frase cheaper than Writesonic?**
