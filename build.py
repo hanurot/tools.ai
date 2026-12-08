@@ -157,7 +157,7 @@ INBOUND = {}
 def card(p):
     return f"""<article class="card"><span class="tag">{html.escape(p.get('type','Review'))}</span>
 <h2><a href="/{p['slug']}/">{html.escape(p['title'])}</a></h2>
-<p>{html.escape(p['description'])}</p><time>{p['date']}</time></article>"""
+<p>{html.escape(p['description'])}</p><time>{p.get('updated', p['date'])}</time></article>"""
 
 
 def build():
@@ -181,7 +181,7 @@ def build():
                   "mainEntityOfPage": f"{URL}/{p['slug']}/", **({"image": p_img} if p_img else {}),
                   "description": p["description"], "datePublished": p["date"],
                   "dateModified": str(p.get("updated", p["date"])),
-                  "author": {"@type": "Organization", "name": CFG["author"]},
+                  "author": {"@type": "Organization", "name": CFG["author"], "url": f"{URL}/about/"}, "inLanguage": "en",
                   "publisher": {"@type": "Organization", "name": CFG["name"],
                                 "logo": {"@type": "ImageObject", "url": f"{URL}/icon-512.png"}}}
         blocks = [schema, breadcrumbs([("Home", "/"), (HUBS[hub][0].split(":")[0], f"/{hub}/"), (p["title"], f"/{p['slug']}/")])]
@@ -194,7 +194,7 @@ def build():
                   'We may earn a commission if you buy through them, at no extra cost to you.</p>')
         upd = f" · Updated {p['updated']}" if p.get("updated") else ""
         body = (f'{crumb}<article class="post"><h1>{html.escape(p["title"])}</h1>'
-                f'<p class="meta">By {CFG["author"]} · {p["date"]}{upd}</p>{notice}{p["html"]}</article>'
+                f'<p class="meta">By <a href="/about/" rel="author">{CFG["author"]}</a> · <time datetime="{p["date"]}">{p["date"]}</time>{upd}</p>{notice}{p["html"]}</article>'
                 + related(p, posts) + signup_box())
         title = p.get("seo_title") or p["title"]
         if len(title) + 15 <= 65:
@@ -232,6 +232,12 @@ def build():
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
         + "".join(f"<url><loc>{URL}{u}</loc>" + (f"<lastmod>{d}</lastmod>" if d else "") + "</url>" for u, d in urls)
         + "</urlset>")
+    llms = [f"# {CFG['name']}", "", f"> {CFG['description']}", "",
+            "Independent reviews, comparisons and pricing guides for AI SEO and content tools. "
+            "Prices are checked against vendors' official pages and dated in each article.", "", "## Articles", ""]
+    llms += [f"- [{p['title']}]({URL}/{p['slug']}/): {p['description']}" for p in posts]
+    llms += ["", "## About", "", f"- [About]({URL}/about/)", f"- [Affiliate disclosure]({URL}/disclosure/)"]
+    (DIST / "llms.txt").write_text("\n".join(llms) + "\n")
     (DIST / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {URL}/sitemap.xml\n")
     items = "".join(f"<item><title>{html.escape(p['title'])}</title><link>{URL}/{p['slug']}/</link>"
                     f"<description>{html.escape(p['description'])}</description><pubDate>{datetime.datetime.strptime(p['date'][:10], '%Y-%m-%d').strftime('%a, %d %b %Y 08:00:00 +0700')}</pubDate></item>"

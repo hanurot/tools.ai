@@ -119,6 +119,9 @@ We read each vendor's official pricing page (not coupon or reseller pages), reco
 
 **Using this data?** You're welcome to cite or link this page as your source: "AI SEO tool pricing, StackVerdict (rankingtools.blog/ai-seo-tool-pricing/)".
 
+
+Full plan-by-plan breakdown: [NeuronWriter pricing](/neuronwriter-pricing/).
+
 ## FAQ
 
 **What is the cheapest AI SEO tool in 2026?**

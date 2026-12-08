@@ -118,6 +118,9 @@ NeuronWriter's **Gold plan ($57–69/month)** includes content sharing with **un
 
 Still comparing? See [9 best Surfer SEO alternatives](/surfer-seo-alternatives/) and our [AI SEO tool pricing table](/ai-seo-tool-pricing/).
 
+
+Full plan-by-plan breakdown: [NeuronWriter pricing](/neuronwriter-pricing/).
+
 ## FAQ
 
 **Is NeuronWriter better than Surfer SEO?**
