@@ -125,6 +125,9 @@ In our hands-on test, Frase's draft scored 94% GEO and 78% SEO, but only 33% EEA
 
 Still comparing? See our full lists of [Surfer SEO alternatives](/surfer-seo-alternatives/) and [Clearscope alternatives](/clearscope-alternatives/).
 
+
+Trying Clearscope first? See [how the Clearscope free trial works](/clearscope-free-trial/).
+
 ## FAQ
 
 **Is Surfer SEO better than Clearscope?**

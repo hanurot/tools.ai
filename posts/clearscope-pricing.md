@@ -88,7 +88,7 @@ The crossover point is around **five or more people**. Below that, Clearscope is
 | **Research → brief → draft** | Partly | Partly | Yes |
 | **AI-search tracking** | 50 queries (ChatGPT, Gemini) | None on Discovery | ChatGPT + Google AI |
 | **Users** | Unlimited | 1 | 1 |
-| **Free trial** | 14 days | 7 days of Pro, card required | 7 days, no card |
+| **Free trial** | 14 days, no card | 7 days of Pro, card required | 7 days, no card |
 
 **Pick Clearscope if** you run a content team, want the simplest grading for many writers, and value unlimited seats.
 **Pick Surfer if** you're one SEO-minded writer who wants detailed on-page guidance ([Surfer SEO vs Clearscope](/surfer-seo-vs-clearscope/)).
@@ -108,6 +108,9 @@ In our hands-on Frase test, the AI draft scored 94% GEO and 78% SEO but only 33%
 
 
 Compare every tool's current price in one table: [AI SEO tool pricing 2026](/ai-seo-tool-pricing/).
+
+
+Trying Clearscope first? See [how the Clearscope free trial works](/clearscope-free-trial/).
 
 ## FAQ
 
