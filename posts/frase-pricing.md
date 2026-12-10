@@ -126,6 +126,9 @@ Want a plan-picker worksheet? It's inside [The Frase Playbook (free PDF)](/free-
 
 Compare every tool's current price in one table: [AI SEO tool pricing 2026](/ai-seo-tool-pricing/).
 
+
+Looking for a coupon? Read [Frase discount codes: what actually works](/frase-discount-code/).
+
 ## FAQ
 
 **Does Frase have a free plan?**

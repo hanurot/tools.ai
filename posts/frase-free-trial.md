@@ -107,6 +107,9 @@ On Starter, Frase says it holds at your monthly limit until the cycle resets or 
 
 For most people, yes. Five articles let you run the full workflow on two or three real posts and still keep credits spare. What the trial can't show is long-term ranking impact, so pair it with an honest look at how much editing each draft needs. Our verdict on the full product is in the [Frase review](/frase-review/), and if you're also considering Surfer, see [Surfer SEO pricing](/surfer-seo-pricing/) and [Frase vs Surfer SEO](/frase-vs-surfer-seo/).
 
+
+Looking for a coupon? Read [Frase discount codes: what actually works](/frase-discount-code/).
+
 ## FAQ
 
 **Does Frase require a credit card for the free trial?**

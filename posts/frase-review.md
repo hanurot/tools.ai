@@ -125,6 +125,9 @@ Head-to-head: [Frase vs Surfer SEO](/frase-vs-surfer-seo/). Leaving Surfer? See 
 
 [Try Frase free for 7 days]({{aff:frase}}){: .cta rel="sponsored nofollow" }
 
+
+Looking for a coupon? Read [Frase discount codes: what actually works](/frase-discount-code/).
+
 ## FAQ
 
 **Does Frase have a free plan?**
