@@ -129,6 +129,9 @@ Compare every tool's current price in one table: [AI SEO tool pricing 2026](/ai-
 
 Looking for a coupon? Read [Frase discount codes: what actually works](/frase-discount-code/).
 
+
+Still deciding? Read our straight answer: [Is Frase worth it?](/is-frase-worth-it/)
+
 ## FAQ
 
 **Does Frase have a free plan?**

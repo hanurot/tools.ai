@@ -128,6 +128,9 @@ Head-to-head: [Frase vs Surfer SEO](/frase-vs-surfer-seo/). Leaving Surfer? See 
 
 Looking for a coupon? Read [Frase discount codes: what actually works](/frase-discount-code/).
 
+
+Still deciding? Read our straight answer: [Is Frase worth it?](/is-frase-worth-it/)
+
 ## FAQ
 
 **Does Frase have a free plan?**
