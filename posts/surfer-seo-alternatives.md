@@ -150,6 +150,9 @@ Want a 7-day evaluation plan? Download [The Frase Playbook (free PDF)](/free-fra
 
 Comparing Frase with Scalenut? See [Frase vs Scalenut](/frase-vs-scalenut/).
 
+
+Looking for a coupon? See [Surfer SEO discount codes: what actually works](/surfer-seo-discount-code/).
+
 ## FAQ
 
 **What is the best free alternative to [Surfer SEO](https://surfer.ai/){: rel="nofollow" }?**

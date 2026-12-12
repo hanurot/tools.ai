@@ -110,6 +110,9 @@ Want a step-by-step workflow before you buy anything? Grab [The Frase Playbook (
 
 Compare every tool's current price in one table: [AI SEO tool pricing 2026](/ai-seo-tool-pricing/).
 
+
+Looking for a coupon? See [Surfer SEO discount codes: what actually works](/surfer-seo-discount-code/).
+
 ## FAQ
 
 **How much does Surfer SEO cost per month?**

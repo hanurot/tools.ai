@@ -88,6 +88,9 @@ Full breakdown: [Surfer SEO pricing](/surfer-seo-pricing/). Every tool's price i
 
 More options: [9 best Surfer SEO alternatives](/surfer-seo-alternatives/).
 
+
+Looking for a coupon? See [Surfer SEO discount codes: what actually works](/surfer-seo-discount-code/).
+
 ## FAQ
 
 **Does Surfer SEO have a free trial in 2026?**
