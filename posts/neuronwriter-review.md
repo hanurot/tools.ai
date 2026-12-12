@@ -89,7 +89,7 @@ Head-to-heads: [Frase vs NeuronWriter](/frase-vs-neuronwriter/) and [NeuronWrite
 - drafted the article section by section;
 - scored it 94% GEO and 78% SEO.
 
-It also tracks ChatGPT and Google AI mentions on its cheapest plan. More: [Is Frase worth it?](/is-frase-worth-it/)
+It also tracks ChatGPT and Google AI mentions on its cheapest plan. More: [Is Frase worth it?](/frase-review/)
 
 **Choose Surfer if** you want the most polished editor and deep AI-visibility tracking, and don't mind paying more. See [Surfer SEO pricing](/surfer-seo-pricing/).
 

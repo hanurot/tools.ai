@@ -12,6 +12,9 @@ from urllib.parse import urlparse
 BASE = urlparse(URL).path.rstrip("/")
 
 
+REDIRECTS = {}
+
+
 def load_posts():
     posts = []
     for f in sorted((ROOT / "posts").glob("*.md")):
@@ -19,6 +22,9 @@ def load_posts():
         m = re.match(r"^---\n(.*?)\n---\n(.*)$", raw, re.S)
         meta, body = yaml.safe_load(m.group(1)), m.group(2)
         if meta.get("draft"):
+            continue
+        if meta.get("redirect_to"):
+            REDIRECTS[meta.get("slug") or f.stem] = meta["redirect_to"]
             continue
         # {{aff:frase}} -> affiliate link
         body = re.sub(r"\{\{aff:(\w+)\}\}", lambda x: CFG["affiliate_links"].get(x.group(1), "#"), body)
@@ -34,6 +40,10 @@ def load_posts():
 _V = CFG.get("verification", {})
 VERIFY = "".join(f'<meta name="{n}" content="{html.escape(_V[k])}">' for k, n in
                  (("google", "google-site-verification"), ("bing", "msvalidate.01")) if _V.get(k))
+_GA4 = CFG.get("analytics", {}).get("ga4", "")
+ANALYTICS = (f'<script async src="https://www.googletagmanager.com/gtag/js?id={html.escape(_GA4)}"></script>'
+             f"<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}"
+             f"gtag('js',new Date());gtag('config','{html.escape(_GA4)}');</script>") if _GA4 else ""
 SITE_SCHEMA = json.dumps([
     {"@context": "https://schema.org", "@type": "WebSite", "name": CFG["name"],
      "alternateName": [urlparse(URL).netloc, "Stack Verdict"], "url": f"{URL}/"},
@@ -50,6 +60,7 @@ def page(title, desc, body, path, extra_head="", image=None, kind="website"):
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="impact-site-verification" value="9945fcc8-ba51-42b7-b2d4-29688b8ca64f">
 {VERIFY}
+{ANALYTICS}
 <title>{html.escape(title)}</title>
 <meta name="description" content="{html.escape(desc)}">
 <link rel="canonical" href="{canonical}">
@@ -224,6 +235,13 @@ def build():
             title = raw.splitlines()[0].lstrip("# ").strip()
             write(f"/{slug}/", page(f"{title} | {CFG['name']}", title,
                                     f'<article class="post">{markdown.markdown(raw)}</article>', f"/{slug}/"))
+
+    for old, target in REDIRECTS.items():
+        dest = f"{URL}{target}"
+        write(f"/{old}/", f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<title>Moved</title><link rel="canonical" href="{dest}">
+<meta http-equiv="refresh" content="0; url={target}"></head>
+<body><p>This page has moved to <a href="{target}">{dest}</a>.</p></body></html>''')
 
     newest = max((str(p.get("updated", p["date"])) for p in posts), default=None)
     urls = ([("/", newest)] + [(f"/{p['slug']}/", str(p.get("updated", p["date"]))) for p in posts]

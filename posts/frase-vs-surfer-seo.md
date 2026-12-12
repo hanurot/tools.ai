@@ -172,7 +172,7 @@ The fastest way to decide is to run one real article through Frase's trial using
 Want a checklist for that week? Grab [The Frase Playbook (free PDF)](/free-frase-playbook/), with a 7-day trial plan and a plan-picker worksheet.
 
 
-Still deciding? Read our straight answer: [Is Frase worth it?](/is-frase-worth-it/)
+Still deciding? Read our straight answer: [Is Frase worth it?](/frase-review/)
 
 ## FAQ
 
