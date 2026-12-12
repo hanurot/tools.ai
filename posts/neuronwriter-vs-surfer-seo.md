@@ -121,6 +121,9 @@ Still comparing? See [9 best Surfer SEO alternatives](/surfer-seo-alternatives/)
 
 Full plan-by-plan breakdown: [NeuronWriter pricing](/neuronwriter-pricing/).
 
+
+Full verdict: [NeuronWriter review](/neuronwriter-review/).
+
 ## FAQ
 
 **Is NeuronWriter better than Surfer SEO?**

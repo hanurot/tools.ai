@@ -121,6 +121,9 @@ NeuronWriter is the value pick for writers who do the writing themselves and wan
 
 Comparing NeuronWriter with Surfer instead? See [NeuronWriter vs Surfer SEO](/neuronwriter-vs-surfer-seo/).
 
+
+Full verdict: [NeuronWriter review](/neuronwriter-review/).
+
 ## FAQ
 
 **Is NeuronWriter cheaper than Frase?**
